@@ -20,7 +20,7 @@ Usage:
     python weekly.py --render-only
     python weekly.py --queue-only
 """
-import os, sys, json, subprocess, urllib.request, urllib.error
+import os, sys, json, shutil, subprocess, urllib.request, urllib.error
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -31,6 +31,13 @@ TIKTOK_CHANNEL = "69cc4db1af47dacb6975e593"
 INSTAGRAM_CHANNEL = "68fff718669affb4c98b8324"
 
 CAROUSELS_PER_WEEK = 7
+
+# Auto-queue (Niall, 7 Dec 2026): when AUTO_QUEUE=1, posts are SCHEDULED, not
+# drafted. The first one goes out VETO_DAYS after the run, one a day at
+# POST_TIME London time, so there is always a window to delete any in Buffer.
+AUTO_QUEUE = os.environ.get("AUTO_QUEUE", "") == "1"
+VETO_DAYS = 2
+POST_HOUR, POST_MINUTE = 10, 0
 MIN_BUFFER_FOLDERS = 14        # render more when fewer than this remain unqueued
 RENDER_BATCH_QUESTIONS = 48    # 12 carousels; endpoint caps limit at 50
 
@@ -179,7 +186,17 @@ def gql(v):
     raise TypeError(f"cannot serialise {type(v)}")
 
 
-def buffer_post(cfg, channel, folder, ratio, caption, title=None):
+def due_at(day_index):
+    """ISO time for the Nth post of this batch, London time with its offset."""
+    from datetime import datetime, timedelta
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo("Europe/London")
+    day = (datetime.now(tz) + timedelta(days=VETO_DAYS + day_index)).date()
+    return datetime(day.year, day.month, day.day, POST_HOUR, POST_MINUTE,
+                    tzinfo=tz).isoformat()
+
+
+def buffer_post(cfg, channel, folder, ratio, caption, title=None, day_index=0):
     """Create one draft. Returns the post dict, or raises RuntimeError."""
     alts = alt_lines(folder)
     assets = []
@@ -190,8 +207,13 @@ def buffer_post(cfg, channel, folder, ratio, caption, title=None):
             "metadata": {"altText": alts.get(n, f"Quiz Lizard carousel slide {i}")}}})
 
     inp = {"text": caption, "channelId": channel, "assets": assets,
-           "schedulingType": Enum("automatic"), "mode": Enum("addToQueue"),
-           "saveToDraft": True}
+           "schedulingType": Enum("automatic")}
+    if AUTO_QUEUE:
+        inp["mode"] = Enum("customScheduled")
+        inp["dueAt"] = due_at(day_index)
+    else:
+        inp["mode"] = Enum("addToQueue")
+        inp["saveToDraft"] = True
     if ratio == "9x16":
         inp["metadata"] = {"tiktok": {"title": title or "Quiz Lizard"}}
     else:
@@ -236,7 +258,7 @@ def queue_week(cfg, remaining):
                 "Approve more questions in the admin swipe review.")
 
     last_ok = None
-    for folder in batch:
+    for day_index, folder in enumerate(batch):
         cap_tt = read_local(folder, "caption_tiktok.txt")
         cap_ig = read_local(folder, "caption_instagram.txt")
         if not cap_tt or not cap_ig:
@@ -244,8 +266,15 @@ def queue_week(cfg, remaining):
             continue
         print(f"  {folder}")
         try:
-            buffer_post(cfg, TIKTOK_CHANNEL, folder, "9x16", cap_tt, tiktok_title(cap_tt))
-            buffer_post(cfg, INSTAGRAM_CHANNEL, folder, "4x5", cap_ig)
+            buffer_post(cfg, TIKTOK_CHANNEL, folder, "9x16", cap_tt,
+                        tiktok_title(cap_tt), day_index)
+            try:
+                buffer_post(cfg, INSTAGRAM_CHANNEL, folder, "4x5", cap_ig,
+                            day_index=day_index)
+            except RuntimeError as e:
+                # Instagram failing (e.g. disconnected in Buffer) must not stop
+                # TikTok or make next week re-queue this folder.
+                problem(f"Instagram: {e}")
         except RuntimeError as e:
             # One bad folder (or a full draft queue) must not cost the rest.
             problem(str(e))
@@ -287,12 +316,25 @@ def render_more(cfg):
     before = folders()
     start = int(before[-1][1:]) if before else 0
     if not DRY:
+        # build.py starts by deleting its output directory (shutil.rmtree).
+        # Never point it at the repo: render into a scratch folder, then move
+        # only the new cNN folders into the repo root.
+        scratch = HERE / "_batch"
+        shutil.rmtree(scratch, ignore_errors=True)
         try:
             subprocess.run([sys.executable, str(HERE / "build.py"),
-                            str(qfile), str(start), str(REPO)], check=True)
+                            str(qfile), str(start), str(scratch)], check=True)
         except subprocess.CalledProcessError as e:
             problem(f"build.py failed ({e.returncode}), pool not topped up.")
+            shutil.rmtree(scratch, ignore_errors=True)
             return []
+        for d in sorted(scratch.iterdir()):
+            if d.is_dir() and d.name.startswith("c") and d.name[1:].isdigit():
+                if (REPO / d.name).exists():
+                    problem(f"{d.name} already exists in the repo; not overwritten.")
+                    continue
+                shutil.move(str(d), str(REPO / d.name))
+        shutil.rmtree(scratch, ignore_errors=True)
 
     new = [f for f in folders() if int(f[1:]) > start]
     if not new:
@@ -322,8 +364,12 @@ def main():
         if queued_to:
             state_set(queued_to)
             n = remaining.index(queued_to) + 1
-            print(f"Queued {n} carousels as drafts, through {queued_to}.")
-            print("Review and promote them in Buffer before they publish.")
+            if AUTO_QUEUE:
+                print(f"Scheduled {n} carousels through {queued_to}, first post "
+                      f"{due_at(0)}. Delete any in Buffer to veto.")
+            else:
+                print(f"Queued {n} carousels as drafts, through {queued_to}.")
+                print("Review and promote them in Buffer before they publish.")
             remaining = remaining[n:]
 
     # ---- 2. Top the pool up. Failures here are reported, not fatal. ----
