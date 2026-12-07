@@ -30,6 +30,8 @@ jobs:
           FEED_URL: ${{ secrets.FEED_URL }}
           AUTOMATION_API_TOKEN: ${{ secrets.AUTOMATION_API_TOKEN }}
           BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
+          # 1 = schedule posts (first one 2 days later); unset = Buffer drafts
+          AUTO_QUEUE: '1'
         run: python pipeline/weekly.py
 
       # Always commit: state.json must advance even when the run reports a
