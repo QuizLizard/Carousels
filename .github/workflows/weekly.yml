@@ -32,7 +32,10 @@ jobs:
           BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
         run: python pipeline/weekly.py
 
+      # Always commit: state.json must advance even when the run reports a
+      # problem, or next week re-queues the same carousels (duplicate posts).
       - name: Commit any new carousels
+        if: always()
         run: |
           git config user.name "Quiz Lizard Bot"
           git config user.email "actions@github.com"

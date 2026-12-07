@@ -20,7 +20,7 @@ Usage:
     python weekly.py --render-only
     python weekly.py --queue-only
 """
-import os, sys, json, subprocess, urllib.request, urllib.error
+import os, sys, json, shutil, subprocess, urllib.request, urllib.error
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -287,12 +287,25 @@ def render_more(cfg):
     before = folders()
     start = int(before[-1][1:]) if before else 0
     if not DRY:
+        # build.py starts by deleting its output directory (shutil.rmtree).
+        # Never point it at the repo: render into a scratch folder, then move
+        # only the new cNN folders into the repo root.
+        scratch = HERE / "_batch"
+        shutil.rmtree(scratch, ignore_errors=True)
         try:
             subprocess.run([sys.executable, str(HERE / "build.py"),
-                            str(qfile), str(start), str(REPO)], check=True)
+                            str(qfile), str(start), str(scratch)], check=True)
         except subprocess.CalledProcessError as e:
             problem(f"build.py failed ({e.returncode}), pool not topped up.")
+            shutil.rmtree(scratch, ignore_errors=True)
             return []
+        for d in sorted(scratch.iterdir()):
+            if d.is_dir() and d.name.startswith("c") and d.name[1:].isdigit():
+                if (REPO / d.name).exists():
+                    problem(f"{d.name} already exists in the repo; not overwritten.")
+                    continue
+                shutil.move(str(d), str(REPO / d.name))
+        shutil.rmtree(scratch, ignore_errors=True)
 
     new = [f for f in folders() if int(f[1:]) > start]
     if not new:
