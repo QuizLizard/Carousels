@@ -1,0 +1,9 @@
+c47_*_01: Quiz question: 'I saw a werewolf with a Chinese menu in his hand.' Name the artist. Four options: A David Bowie, B Tom Waits, C Randy Newman, D Warren Zevon
+c47_*_02: Answer slide. 'I saw a werewolf with a Chinese menu in his hand.' Name the artist. Correct answer: Warren Zevon, chosen by 30 percent. Full vote: David Bowie 45 percent, Tom Waits 25 percent, Randy Newman 0 percent, Warren Zevon 30 percent
+c47_*_03: Quiz question: Which actor famously turned down the iconic role of Han Solo in 'Star Wars'? Four options: A Robert De Niro, B Al Pacino, C Dustin Hoffman, D Jack Nicholson
+c47_*_04: Answer slide. Which actor famously turned down the iconic role of Han Solo in 'Star Wars'? Correct answer: Al Pacino, chosen by 20 percent. Full vote: Robert De Niro 35 percent, Al Pacino 20 percent, Dustin Hoffman 25 percent, Jack Nicholson 20 percent
+c47_*_05: Quiz question: A woodpecker's tongue is so long that to store it, the bird does what? Four options: A Coils it in a throat pouch, B Retracts it into its chest cavity, C Wraps it around its skull, D Folds it in half
+c47_*_06: Answer slide. A woodpecker's tongue is so long that to store it, the bird does what? Correct answer: Wraps it around its skull, chosen by 25 percent. Full vote: Coils it in a throat pouch 40 percent, Retracts it into its chest cavity 20 percent, Wraps it around its skull 25 percent, Folds it in half 15 percent
+c47_*_07: Quiz question: How old were writers Seth Rogen and Evan Goldberg when they first wrote the script for 'Superbad'? Four options: A 13, B 17, C 19, D 21
+c47_*_08: Answer slide. How old were writers Seth Rogen and Evan Goldberg when they first wrote the script for 'Superbad'? Correct answer: 13, chosen by 20 percent. Full vote: 13 20 percent, 17 35 percent, 19 25 percent, 21 20 percent
+c47_*_09: Score guide. 4 out of 4 top of the class, 2 to 3 not bad, 0 to 1 need more practice. Play the daily quiz at quizlizard.app

@@ -1,0 +1,9 @@
+c46_*_01: Quiz question: What was the original name of the influential post-punk band, Joy Division? Four options: A Warsaw, B Stiff Kittens, C The Sex Pistols, D The Cure
+c46_*_02: Answer slide. What was the original name of the influential post-punk band, Joy Division? Correct answer: Warsaw, chosen by 40 percent. Full vote: Warsaw 40 percent, Stiff Kittens 55 percent, The Sex Pistols 5 percent, The Cure 0 percent
+c46_*_03: Quiz question: Which planet has a day longer than its year? Four options: A Uranus, B Mercury, C Mars, D Venus
+c46_*_04: Answer slide. Which planet has a day longer than its year? Correct answer: Venus, chosen by 20 percent. Full vote: Uranus 35 percent, Mercury 25 percent, Mars 20 percent, Venus 20 percent
+c46_*_05: Quiz question: Pavlov is famous for his work with dogs. What was the Russian scientist's lesser-known first name? Four options: A Nikolai, B Ivan, C Dmitri, D Vladimir
+c46_*_06: Answer slide. Pavlov is famous for his work with dogs. What was the Russian scientist's lesser-known first name? Correct answer: Ivan, chosen by 25 percent. Full vote: Nikolai 40 percent, Ivan 25 percent, Dmitri 20 percent, Vladimir 15 percent
+c46_*_07: Quiz question: Three of these 'Saturday Night Live' alumni have won an Emmy for acting. Who has not? Four options: A Bill Hader, B Kate McKinnon, C Adam Sandler, D Eddie Murphy
+c46_*_08: Answer slide. Three of these 'Saturday Night Live' alumni have won an Emmy for acting. Who has not? Correct answer: Adam Sandler, chosen by 20 percent. Full vote: Bill Hader 35 percent, Kate McKinnon 25 percent, Adam Sandler 20 percent, Eddie Murphy 20 percent
+c46_*_09: Score guide. 4 out of 4 top of the class, 2 to 3 not bad, 0 to 1 need more practice. Play the daily quiz at quizlizard.app
