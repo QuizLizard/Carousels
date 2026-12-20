@@ -1,0 +1,9 @@
+c53_*_01: Quiz question: Which of these popular bottled water brands does not belong to Nestlé? Four options: A Dasani, B S.Pellegrino, C Acqua Panna, D Perrier
+c53_*_02: Answer slide. Which of these popular bottled water brands does not belong to Nestlé? Correct answer: Dasani, chosen by 35 percent. Full vote: Dasani 35 percent, S.Pellegrino 40 percent, Acqua Panna 20 percent, Perrier 5 percent
+c53_*_03: Quiz question: In Japanese folklore, how many tails does a Kitsune grow to signify its maximum power and wisdom? Four options: A Seven, B Thirteen, C One Hundred, D Nine
+c53_*_04: Answer slide. In Japanese folklore, how many tails does a Kitsune grow to signify its maximum power and wisdom? Correct answer: Nine, chosen by 35 percent. Full vote: Seven 40 percent, Thirteen 20 percent, One Hundred 5 percent, Nine 35 percent
+c53_*_05: Quiz question: What maneuver involves dipping a spacecraft into a planet's upper atmosphere to slow down and save fuel? Four options: A Atmospheric Dragging, B Aerobraking, C Skimming Pass, D Gas Grazing
+c53_*_06: Answer slide. What maneuver involves dipping a spacecraft into a planet's upper atmosphere to slow down and save fuel? Correct answer: Aerobraking, chosen by 40 percent. Full vote: Atmospheric Dragging 45 percent, Aerobraking 40 percent, Skimming Pass 15 percent, Gas Grazing 0 percent
+c53_*_07: Quiz question: What simple phrase does supermodel Cara Delevingne have tattooed on the sole of her foot? Four options: A Step Up, B Head Over Heels, C Made in England, D Don't Tread On Me
+c53_*_08: Answer slide. What simple phrase does supermodel Cara Delevingne have tattooed on the sole of her foot? Correct answer: Made in England, chosen by 30 percent. Full vote: Step Up 40 percent, Head Over Heels 25 percent, Made in England 30 percent, Don't Tread On Me 5 percent
+c53_*_09: Score guide. 4 out of 4 top of the class, 2 to 3 not bad, 0 to 1 need more practice. Play the daily quiz at quizlizard.app
