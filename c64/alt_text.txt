@@ -1,0 +1,9 @@
+c64_*_01: Quiz question: Winners of Wimbledon receive what size replica of the trophy to take home? Four options: A A half-size replica, B A three-quarter size replica, C A full-size replica, D A miniature medal
+c64_*_02: Answer slide. Winners of Wimbledon receive what size replica of the trophy to take home? Correct answer: A three-quarter size replica, chosen by 40 percent. Full vote: A half-size replica 40 percent, A three-quarter size replica 40 percent, A full-size replica 15 percent, A miniature medal 5 percent
+c64_*_03: Quiz question: From which country does the piano originate? Four options: A Austria, B Germany, C France, D Italy
+c64_*_04: Answer slide. From which country does the piano originate? Correct answer: Italy, chosen by 35 percent. Full vote: Austria 35 percent, Germany 25 percent, France 5 percent, Italy 35 percent
+c64_*_05: Quiz question: In which year did the British television series "The Bill" end? Four options: A 2010, B 2012, C 2007, D 2001
+c64_*_06: Answer slide. In which year did the British television series "The Bill" end? Correct answer: 2010, chosen by 40 percent. Full vote: 2010 40 percent, 2012 40 percent, 2007 10 percent, 2001 10 percent
+c64_*_07: Quiz question: Steely Dan is named after an object in William S. Burroughs' novel 'Naked Lunch'. What is it? Four options: A A type of handgun, B A futuristic car, C A steam-powered dildo, D A surgical instrument
+c64_*_08: Answer slide. Steely Dan is named after an object in William S. Burroughs' novel 'Naked Lunch'. What is it? Correct answer: A steam-powered dildo, chosen by 40 percent. Full vote: A type of handgun 45 percent, A futuristic car 15 percent, A steam-powered dildo 40 percent, A surgical instrument 0 percent
+c64_*_09: Score guide. 4 out of 4 top of the class, 2 to 3 not bad, 0 to 1 need more practice. Play the daily quiz at quizlizard.app

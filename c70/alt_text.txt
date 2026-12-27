@@ -1,0 +1,9 @@
+c70_*_01: Quiz question: What brand of cigarettes is a recurring easter egg in Quentin Tarantino's films? Four options: A Red Apple, B Chesterfield, C Big Kahuna, D Morley
+c70_*_02: Answer slide. What brand of cigarettes is a recurring easter egg in Quentin Tarantino's films? Correct answer: Red Apple, chosen by 40 percent. Full vote: Red Apple 40 percent, Chesterfield 35 percent, Big Kahuna 15 percent, Morley 10 percent
+c70_*_03: Quiz question: Which star played a high school basketball player in the original 'Buffy the Vampire Slayer' movie? Four options: A Brendan Fraser, B Casey Affleck, C Matt Damon, D Ben Affleck
+c70_*_04: Answer slide. Which star played a high school basketball player in the original 'Buffy the Vampire Slayer' movie? Correct answer: Ben Affleck, chosen by 35 percent. Full vote: Brendan Fraser 25 percent, Casey Affleck 25 percent, Matt Damon 15 percent, Ben Affleck 35 percent
+c70_*_05: Quiz question: In South Korea, what is the most common surname, held by over 20% of the population? Four options: A Park, B Kim, C Lee, D Choi
+c70_*_06: Answer slide. In South Korea, what is the most common surname, held by over 20% of the population? Correct answer: Kim, chosen by 45 percent. Full vote: Park 35 percent, Kim 45 percent, Lee 20 percent, Choi 0 percent
+c70_*_07: Quiz question: Bank of America was originally founded in 1904 under what name, to serve immigrants in San Francisco? Four options: A Bank of California, B Bank of the West, C Bank of Italy, D Bank of San Francisco
+c70_*_08: Answer slide. Bank of America was originally founded in 1904 under what name, to serve immigrants in San Francisco? Correct answer: Bank of Italy, chosen by 30 percent. Full vote: Bank of California 30 percent, Bank of the West 25 percent, Bank of Italy 30 percent, Bank of San Francisco 15 percent
+c70_*_09: Score guide. 4 out of 4 top of the class, 2 to 3 not bad, 0 to 1 need more practice. Play the daily quiz at quizlizard.app

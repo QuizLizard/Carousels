@@ -1,0 +1,9 @@
+c67_*_01: Quiz question: What is the most common surname in the United States? Four options: A Johnson, B Williams, C Smith, D Brown
+c67_*_02: Answer slide. What is the most common surname in the United States? Correct answer: Smith, chosen by 50 percent. Full vote: Johnson 50 percent, Williams 0 percent, Smith 50 percent, Brown 0 percent
+c67_*_03: Quiz question: Which comedian is the creator and original host of Dave's hit comedy panel show 'Taskmaster'? Four options: A Greg Davies, B Alex Horne, C James Acaster, D Josie Long
+c67_*_04: Answer slide. Which comedian is the creator and original host of Dave's hit comedy panel show 'Taskmaster'? Correct answer: Alex Horne, chosen by 45 percent. Full vote: Greg Davies 40 percent, Alex Horne 45 percent, James Acaster 15 percent, Josie Long 0 percent
+c67_*_05: Quiz question: Skateboarding debuted at the Tokyo 2020 Olympics with two distinct disciplines. What were they? Four options: A Vert and Freestyle, B Longboard and Half-pipe, C Downhill and Slalom, D Park and Street
+c67_*_06: Answer slide. Skateboarding debuted at the Tokyo 2020 Olympics with two distinct disciplines. What were they? Correct answer: Park and Street, chosen by 45 percent. Full vote: Vert and Freestyle 40 percent, Longboard and Half-pipe 15 percent, Downhill and Slalom 0 percent, Park and Street 45 percent
+c67_*_07: Quiz question: Oology is the study of eggs. What extinct bird laid the largest known bird egg, weighing up to 22 pounds? Four options: A Elephant Bird, B Great Auk, C Dodo, D Moa
+c67_*_08: Answer slide. Oology is the study of eggs. What extinct bird laid the largest known bird egg, weighing up to 22 pounds? Correct answer: Elephant Bird, chosen by 35 percent. Full vote: Elephant Bird 35 percent, Great Auk 35 percent, Dodo 30 percent, Moa 0 percent
+c67_*_09: Score guide. 4 out of 4 top of the class, 2 to 3 not bad, 0 to 1 need more practice. Play the daily quiz at quizlizard.app

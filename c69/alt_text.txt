@@ -1,0 +1,9 @@
+c69_*_01: Quiz question: Before his solo career and CSNY, what influential folk-rock group was Neil Young a key member of? Four options: A The Byrds, B Buffalo Springfield, C The Mamas & the Papas, D The Lovin' Spoonful
+c69_*_02: Answer slide. Before his solo career and CSNY, what influential folk-rock group was Neil Young a key member of? Correct answer: Buffalo Springfield, chosen by 35 percent. Full vote: The Byrds 30 percent, Buffalo Springfield 35 percent, The Mamas & the Papas 20 percent, The Lovin' Spoonful 15 percent
+c69_*_03: Quiz question: What word describes mishearing a song lyric, like 'sweet dreams are made of cheese'? Four options: A Malapropism, B Spoonerism, C Solecism, D Mondegreen
+c69_*_04: Answer slide. What word describes mishearing a song lyric, like 'sweet dreams are made of cheese'? Correct answer: Mondegreen, chosen by 45 percent. Full vote: Malapropism 35 percent, Spoonerism 15 percent, Solecism 5 percent, Mondegreen 45 percent
+c69_*_05: Quiz question: Until 1995 in Ontario, Canada, a law required a certain food product to be sold white, not yellow. Four options: A Margarine, B Vanilla ice cream, C Mayonnaise, D Lard
+c69_*_06: Answer slide. Until 1995 in Ontario, Canada, a law required a certain food product to be sold white, not yellow. Correct answer: Margarine, chosen by 40 percent. Full vote: Margarine 40 percent, Vanilla ice cream 35 percent, Mayonnaise 15 percent, Lard 10 percent
+c69_*_07: Quiz question: Dry ice is the solid form of what substance? Four options: A Nitrogen, B Ammonia, C Carbon dioxide, D Oxygen
+c69_*_08: Answer slide. Dry ice is the solid form of what substance? Correct answer: Carbon dioxide, chosen by 50 percent. Full vote: Nitrogen 50 percent, Ammonia 0 percent, Carbon dioxide 50 percent, Oxygen 0 percent
+c69_*_09: Score guide. 4 out of 4 top of the class, 2 to 3 not bad, 0 to 1 need more practice. Play the daily quiz at quizlizard.app
